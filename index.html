@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aniversário do Gabriel 🎉</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="hero">
+        <h1>Você está convidado!</h1>
+        <p>Vamos comemorar meu aniversário juntos 🎂</p>
+        <a href="#confirmar" class="cta">Confirmar Presença</a>
+        <div id="relogio" style="font-size:1.2em; margin-top:10px;"></div>
+    </header>
+
+    <section class="detalhes">
+        <h2>Detalhes da Festa</h2>
+        <ul>
+            <li><strong>Data:</strong> 02 de Agosto</li>
+            <li><strong>Hora:</strong> 19h</li>
+            <li><strong>Local:</strong> Salão de Festas – Rua da Alegria, 123</li>
+            <li><strong>Traje:</strong> Casual com um toque de brilho ✨</li>
+        </ul>
+    </section>
+
+    <section class="galeria">
+        <h2>Festas anteriores 🥳</h2>
+        <div class="fotos">
+            <img src="img/foto1.jpg" alt="Festa 2022" />
+            <img src="img/foto2.jpg" alt="Festa 2023" />
+            <img src="img/foto3.jpg" alt="Amigos reunidos" />
+        </div>
+    </section>
+
+    <section id="confirmar" class="formulario">
+        <h2>Confirme sua presença</h2>
+        <form>
+            <input type="text" placeholder="Seu nome" required />
+            <input type="email" placeholder="Seu e-mail" required />
+            <button type="submit">Confirmar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Te espero lá! 💜</p>
+    </footer>
+
+    <script>
+        function atualizarRelogio() {
+            const agora = new Date();
+            const horas = agora.getHours().toString().padStart(2, '0');
+            const minutos = agora.getMinutes().toString().padStart(2, '0');
+            const segundos = agora.getSeconds().toString().padStart(2, '0');
+            document.getElementById('relogio').textContent = `${horas}:${minutos}:${segundos}`;
+        }
+        setInterval(atualizarRelogio, 1000);
+        atualizarRelogio();
+    </script>
+</body>
+
+</html>
